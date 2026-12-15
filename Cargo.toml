@@ -1,6 +1,16 @@
 [package]
 name = "striangles"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+eframe = { version = "0.37", default-features = false, features = [
+    "default_fonts",
+    "glow",
+    "wayland",
+    "x11",
+] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+printpdf = { version = "0.7", default-features = false }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
